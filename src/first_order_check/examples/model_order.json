@@ -1,0 +1,13 @@
+{
+  "revenue": 120000,
+  "product_cost": 78000,
+  "freight_and_insurance": 6500,
+  "duties_paid_by_seller": 0,
+  "distributor_or_agent_fee": 9600,
+  "standards_and_certification": 4000,
+  "documents_and_bank_fees": 1200,
+  "payment_days": 75,
+  "annual_cost_of_capital": 0.08,
+  "currency_hedge_rate": 0.004,
+  "warranty_and_returns_rate": 0.01
+}
